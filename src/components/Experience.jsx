@@ -36,6 +36,18 @@ const ExperienceCard = ({ experience }) => (
         {experience.company_name}
       </p>
     </div>
+    {experience.liveLink && (
+      <motion.a
+        href={experience.liveLink}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="live-project-link mt-5 inline-block"
+        whileHover={{ scale: 1.04 }}
+        whileTap={{ scale: 0.98 }}
+      >
+        Visit Live Project →
+      </motion.a>
+    )}
     <ul className="mt-5 list-disc ml-5 space-y-2">
       {experience.points.map((point, index) => (
         <li

@@ -36,14 +36,21 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I am a Passionate Software Developer with 2 years of professional
-        experience and specializing in FullStack development using .Net and
-        React js. I have expertise in building scalable and secure API`s.
-        Proficient in designing Rest APIs, integrating third-party services, and
-        optimizing database performance with MySQL and MongoDB. Experienced in
-        working within Agile teams, implementing real-time features, and
-        collaborating with DevOps build Team and also monitoring and managing
-        builds.
+        I'm a Frontend Developer with 1.5 years of professional experience at
+        Cognizant, specializing in building responsive, user-friendly web
+        applications using React.js, JavaScript, TypeScript, HTML, CSS, and
+        Material UI. During my time at Cognizant, I contributed to
+        Microsoft-related projects, developing reusable UI components,
+        integrating REST APIs, implementing user-facing features, and building
+        dashboard interfaces. Alongside my professional experience, I
+        independently designed and developed Doll Eats, a food-related web
+        application using Next.js and PostgreSQL. This project helped me
+        strengthen my skills in application development, frontend architecture,
+        database integration, debugging, and problem-solving. I continuously
+        work on improving my technical skills and exploring modern web
+        technologies. I'm passionate about creating clean, scalable, and
+        responsive applications and looking forward to contributing to a
+        collaborative development team.
       </motion.p>
       <div className="mt-20 flex flex-wrap gap-10">
         {services.map((service, index) => (
